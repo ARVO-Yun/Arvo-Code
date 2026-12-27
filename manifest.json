@@ -1,4 +1,11 @@
 {
   "schemaVersion": 1,
-  "announcements": []
+  "announcements": [
+    {
+      "id": "arvo-code-0.1.53-ops-efficiency",
+      "title": "Arvo Code 0.1.53：Agent 工具效率优化",
+      "body": "0.1.53 引入原生高效文件查找、搜索摘要、混合批处理及结果分页，并按任务加载工具。相较 0.1.52，在同一个搜索统计任务的合成对照中，常见上下文下预计整次输入 Token 消耗降低约 12%–26%。该数字基于通用分词器及相同两次模型请求的估算，实际节省随模型、上下文和任务类型变化。",
+      "publishedAtMs": 1798336895580
+    }
+  ]
 }
