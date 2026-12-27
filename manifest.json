@@ -12,6 +12,19 @@
       "title": "Arvo Code 0.1.56｜体验与上下文效率优化",
       "body": "• 优化 Agent 请求前缀及工具定义复用，减少不必要的上下文变动，改善缓存命中稳定性。\n• 新增上下文压缩阈值自定义设置，支持 Token 数及百分比。\n• 优化订阅模型与额度管理，模型目录按需刷新，订阅额度每五分钟更新。\n• 全新局部使用引导，支持逐步了解真实界面与功能。\n\n实际缓存命中率随模型、上下文和任务变化。",
       "publishedAtMs": 1798354596397
+    },
+    {
+      "id": "arvo-code-0.1.58-context-insights",
+      "title": "Arvo Code 0.1.58｜上下文洞察与安装更新",
+      "body": "• 新增上下文洞察面板：在「使用情况」查看模型请求时间线、缓存命中趋势、上下文文本结构与压缩前后对比。\n• 请求明细从本版开始记录，不回填或猜测历史数据。\n• 优化免费模型卡片，移除重复悬浮提示。\n• 提供 Windows x64 安装包，支持原地更新。",
+      "publishedAtMs": 1798356493273
     }
-  ]
+  ],
+  "release": {
+    "version": "0.1.58",
+    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.58-x64-setup.exe",
+    "sha256": "30487cf68ae9166719e9411992ea433856eb0665673c687d912e71031dab2186",
+    "notes": "• 新增上下文洞察面板：在「使用情况」查看模型请求时间线、缓存命中趋势、上下文文本结构与压缩前后对比。\n• 请求明细从本版开始记录，不回填或猜测历史数据。\n• 优化免费模型卡片，移除重复悬浮提示。\n• 提供 Windows x64 安装包，支持原地更新。"
+  }
 }
