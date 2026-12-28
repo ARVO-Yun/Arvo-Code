@@ -57,10 +57,10 @@
     }
   ],
   "release": {
-    "version": "0.1.65",
+    "version": "0.1.66",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.65-x64-setup.exe",
-    "sha256": "6c0f6632e1caee677f4f69ed7b979765797310dbd88c1c41d2b34213e06cf48f",
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.66-x64-setup.exe",
+    "sha256": "4db0991e97266e70bebb27e1a4cf27fe36472b45ddebc3a6449aa20eaf2bd6ed",
     "notes": ""
   }
 }
