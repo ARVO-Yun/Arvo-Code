@@ -57,10 +57,10 @@
     }
   ],
   "release": {
-    "version": "0.1.64",
+    "version": "0.1.65",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.64-x64-setup.exe",
-    "sha256": "42c2e9ac1163f6f5e25aa1f0726eea1255b57b18c04f20ae64950284fde665c8",
-    "notes": "## Arvo Code 0.1.64\n\n### 对话执行过程\n- 完整修复最外层的执行过程折叠：成功、失败、拒绝及超时的工具记录均可统一收起，正文仍保持原本的展示顺序。\n- 连续同类工具自动归组，命令、搜索、读取、编辑可逐层查看具体调用和实际输出。\n- 接入 AI Elements 执行时间线，使用紧凑步骤、状态图标和来源标签。\n\n### 语音输入\n- 接入 MatrixOrb 点阵语音球，录音时根据真实麦克风音量变化，识别时切换动画。\n- 保留本地语音识别、取消与完成录音、原光标位置插入及现有草稿，不自动发送。\n\n### 来源展示\n- 接入 Web Search 来源卡片、展开动画与行内引用预览；引用仅关联实际存在的来源记录。本版不新增独立联网搜索后端。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.65-x64-setup.exe",
+    "sha256": "6c0f6632e1caee677f4f69ed7b979765797310dbd88c1c41d2b34213e06cf48f",
+    "notes": ""
   }
 }
