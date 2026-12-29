@@ -90,13 +90,19 @@
       "title": "Arvo Code 0.1.72 更新公告",
       "body": "- 新增 ARVO 小说套件的 13 项原生 Skill，覆盖长短篇创作、项目准备、拆文、扫榜、导入、去 AI 味、审稿、封面提示词与发布资料；按实际配置调用工具，不强制依赖其他 Agent 的脚本。\n- 官方扩展开发 Skill 随应用安装，与小说套件共 14 项；Skill 可直接引用，不再显示“可添加”或启用开关，删除后不会自动重新安装。插件启停独立。\n- 点击侧栏更新入口后持续显示加载动效并防止重复请求，失败时恢复操作并提示原因。\n- 增加官方安装包下载回退路径，兼容直连和系统代理，继续验证 HTTPS 与安装包 SHA-256 完整性。",
       "publishedAtMs": 1798553456501
+    },
+    {
+      "id": "arvo-code-0.1.73-story-suite",
+      "title": "Arvo Code 0.1.73 更新公告",
+      "body": "- ARVO 小说套件合并成一个 Skill，内含原有 13 个工作流；聊天只需引用一个套件，按任务使用长短篇创作、拆文、扫榜、导入、审稿、封面等流程。\n- 已安装 0.1.72 的未修改官方小说 Skill 自动合并，历史引用继续可用；自定义修改保留，主动删除的套件不会自动恢复。",
+      "publishedAtMs": 1798554116708
     }
   ],
   "release": {
-    "version": "0.1.72",
+    "version": "0.1.73",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.72-x64-setup.exe",
-    "sha256": "5a565be9cfbeedcbe3ec34282408690a0923248a3628309e481fe1e1049798d8",
-    "notes": "- 新增 ARVO 小说套件的 13 项原生 Skill，覆盖长短篇创作、项目准备、拆文、扫榜、导入、去 AI 味、审稿、封面提示词与发布资料；按实际配置调用工具，不强制依赖其他 Agent 的脚本。\n- 官方扩展开发 Skill 随应用安装，与小说套件共 14 项；Skill 可直接引用，不再显示“可添加”或启用开关，删除后不会自动重新安装。插件启停独立。\n- 点击侧栏更新入口后持续显示加载动效并防止重复请求，失败时恢复操作并提示原因。\n- 增加官方安装包下载回退路径，兼容直连和系统代理，继续验证 HTTPS 与安装包 SHA-256 完整性。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.73-x64-setup.exe",
+    "sha256": "3a7576cebb308d3f560a5b59c3ba8bdb6bae92f1c850b88541e9e3e00399a836",
+    "notes": "- ARVO 小说套件合并成一个 Skill，内含原有 13 个工作流；聊天只需引用一个套件，按任务使用长短篇创作、拆文、扫榜、导入、审稿、封面等流程。\n- 已安装 0.1.72 的未修改官方小说 Skill 自动合并，历史引用继续可用；自定义修改保留，主动删除的套件不会自动恢复。"
   }
 }
