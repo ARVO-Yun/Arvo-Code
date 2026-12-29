@@ -57,10 +57,10 @@
     }
   ],
   "release": {
-    "version": "0.1.66",
+    "version": "0.1.67",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.66-x64-setup.exe",
-    "sha256": "4db0991e97266e70bebb27e1a4cf27fe36472b45ddebc3a6449aa20eaf2bd6ed",
-    "notes": ""
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.67-x64-setup.exe",
+    "sha256": "baf0ebdb6a4acd2f3cd8b15c0dd6c9739a87c43d506ec06eb7142bfb8ca494f8",
+    "notes": "新增自定义联网搜索模式与云端语音识别，支持用户自行接入兼容服务、拉取实际模型目录或手动选择。"
   }
 }
