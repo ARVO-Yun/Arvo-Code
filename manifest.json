@@ -96,13 +96,19 @@
       "title": "Arvo Code 0.1.73 更新公告",
       "body": "- ARVO 小说套件合并成一个 Skill，内含原有 13 个工作流；聊天只需引用一个套件，按任务使用长短篇创作、拆文、扫榜、导入、审稿、封面等流程。\n- 已安装 0.1.72 的未修改官方小说 Skill 自动合并，历史引用继续可用；自定义修改保留，主动删除的套件不会自动恢复。",
       "publishedAtMs": 1798554116708
+    },
+    {
+      "id": "arvo-code-0.1.74-composer-references",
+      "title": "Arvo Code 0.1.74 更新公告",
+      "body": "- 输入框 @、/skill、/plugin 支持引用实际安装的 Skill 与当前可用插件；Skill 正文会传给 Agent，已启用的 MCP 插件实际工具定义会预载到本轮工具目录，免 Key 联网搜索也可引用。\n- 新增 /plan、/review、/summarize、/search、/test 任务快捷命令，保留模型、思考强度与附件选择。\n- 辅助对话支持文本 Skill 引用；工具插件仍由主 Agent 执行，停用或无法连接的插件不自动启用，原权限及审批保持不变。",
+      "publishedAtMs": 1798555144734
     }
   ],
   "release": {
-    "version": "0.1.73",
+    "version": "0.1.74",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.73-x64-setup.exe",
-    "sha256": "3a7576cebb308d3f560a5b59c3ba8bdb6bae92f1c850b88541e9e3e00399a836",
-    "notes": "- ARVO 小说套件合并成一个 Skill，内含原有 13 个工作流；聊天只需引用一个套件，按任务使用长短篇创作、拆文、扫榜、导入、审稿、封面等流程。\n- 已安装 0.1.72 的未修改官方小说 Skill 自动合并，历史引用继续可用；自定义修改保留，主动删除的套件不会自动恢复。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.74-x64-setup.exe",
+    "sha256": "bd8871910aa458af5e66a1f32dec5a16d068b72d703b2b997dfdd5a379412ced",
+    "notes": "- 输入框 @、/skill、/plugin 支持引用实际安装的 Skill 与当前可用插件；Skill 正文会传给 Agent，已启用的 MCP 插件实际工具定义会预载到本轮工具目录，免 Key 联网搜索也可引用。\n- 新增 /plan、/review、/summarize、/search、/test 任务快捷命令，保留模型、思考强度与附件选择。\n- 辅助对话支持文本 Skill 引用；工具插件仍由主 Agent 执行，停用或无法连接的插件不自动启用，原权限及审批保持不变。"
   }
 }
