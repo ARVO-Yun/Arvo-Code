@@ -60,13 +60,19 @@
       "title": "Arvo Code 0.1.67｜独立联网搜索与云端语音识别",
       "body": "本次更新扩展了模型与服务的自主接入能力。\n\n• 联网搜索：新增“使用模型自带联网 / 使用独立搜索 Key”两种策略。可按照 Tavily、Brave、OpenAI Responses 或 Chat Completions 兼容协议配置自己的 Base URL 和 API Key；支持模型目录的服务可拉取实际模型并选择，亦可手动填写模型 ID。需要搜索能力的模型才可使用相应接口。独立搜索经确认后调用，并展示真实来源，不强制使用 Arvo 提供的搜索。\n\n• 语音输入：保留原有 SenseVoice 本地识别，新增 OpenAI 兼容的云端语音转文字。用户可自行配置地址、Key、语音模型，支持真实模型列表拉取和手动填写，不再必须部署本地识别模型。\n\n• 密钥与兼容：搜索和语音密钥由原生凭据存储管理，不写入前端配置。现有模型渠道、订阅和本地语音配置保持不变，独立搜索及云端识别默认不启用；第三方接口的使用量和费用以服务商实际规则为准。",
       "publishedAtMs": 1798542865837
+    },
+    {
+      "id": "arvo-code-0.1.68-subagents-search-skills",
+      "title": "Arvo Code 0.1.68｜子代理、免 Key 联网及专属 Skill",
+      "body": "本次更新新增三个能力：\n\n• 子代理协作：在配置中可启用，主 Agent 按任务边界选择委派，支持并行执行、状态查询、等待、追加任务和取消，完成后回传结果及实际用量。子代理默认仅使用经授权的只读分析工具，不直接写入文件或执行终端命令。\n• 免 Key 联网搜索插件：支持 Tavily、AnySearch、Keenable 三个来源，可独立启停并调整优先级；请求失败或限流时自动切换，冷却后恢复优先来源。默认关闭，保留模型自带联网和自定义搜索服务两种模式。第三方公开服务可能有额度限制。\n• Arvo Code 专属 Skill：内置十套适配工作流，支持自行添加、编辑和手动导入；不再主动扫描本机其他 Skill 目录。\n\n保留既有个人配置，安装更新无需重新配置。\n\nWindows x64 安装包。",
+      "publishedAtMs": 1798544102721
     }
   ],
   "release": {
-    "version": "0.1.67",
+    "version": "0.1.68",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.67-x64-setup.exe",
-    "sha256": "baf0ebdb6a4acd2f3cd8b15c0dd6c9739a87c43d506ec06eb7142bfb8ca494f8",
-    "notes": "新增自定义联网搜索模式与云端语音识别，支持用户自行接入兼容服务、拉取实际模型目录或手动选择。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.68-x64-setup.exe",
+    "sha256": "425fb736e0cfd796c8557d3d5bd25520f02205b367654bc66169b5308e4d91e9",
+    "notes": "新增子代理协作、免 Key 搜索自动切换，以及 Arvo Code 专属 Skill；停止主动扫描本机技能。"
   }
 }
