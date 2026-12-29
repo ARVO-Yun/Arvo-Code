@@ -72,13 +72,19 @@
       "title": "Arvo Code 0.1.69｜插件、Skill 与诊断日志",
       "body": "本次更新：\n- 重整插件与 Skill 界面，统一添加入口，移除预置 Skill，保留用户已有技能，支持编辑、删除和格式检查。\n- 新增版本化扩展导入规范：Skill 支持 JSON、Markdown、TXT；插件支持声明式 HTTP MCP 清单；校验失败给出具体原因。\n- 新增设置中的诊断日志查看、刷新及手动导出，过滤请求内容、密钥和敏感信息。\n- 已授权的终端工具纳入默认工具目录；模型请求尚未加载或不可用的工具时仅安全重试一次，不执行不存在或未授权的工具。\n- 优化官方更新检查和安装下载，支持优先直连、失败后跟随系统代理。\n\n保留现有个人设置，无需重新配置。",
       "publishedAtMs": 1798545664697
+    },
+    {
+      "id": "arvo-code-0.1.70-extensions-conversations",
+      "title": "Arvo Code 0.1.70 | 插件、Skill 与会话体验",
+      "body": "本次更新：\n- 插件与 Skill 改为卡片式管理，详情、配置、版本及删除等操作集中在弹窗内。\n- 新增官方「Arvo Code 扩展开发」Skill，按需添加，帮助 AI 制作符合规范的插件与 Skill；保留导入格式校验和失败原因。\n- 优化查看报告、查看日志的弹窗，支持刷新和导出。\n- 重试与继续处理直接在原会话恢复任务，无需重新发送消息；创建聊天分支时，新会话独立显示，继承分支点之前的上下文。\n- 完成 macOS 源码层面的平台适配准备，包括原生安装配置、钥匙串、快捷键、本地语音运行包及独立更新渠道。当前发布 Windows 安装包，macOS 安装包与实机验证后续进行。",
+      "publishedAtMs": 1798548757501
     }
   ],
   "release": {
-    "version": "0.1.69",
+    "version": "0.1.70",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.69-x64-setup.exe",
-    "sha256": "15537da6c00527ae25492f07f66c44ef37d29a26fda2f573067aa2654f3df738",
-    "notes": "插件与 Skill 统一管理、导入校验、诊断日志和未知工具安全重试；改善更新网络兼容性。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.70-x64-setup.exe",
+    "sha256": "41e3ad7d1df31e12b52f0d0fd9f28fde2031b821587a6a50f2649c1e15737047",
+    "notes": "本次更新：\n- 插件与 Skill 改为卡片式管理，详情、配置、版本及删除等操作集中在弹窗内。\n- 新增官方「Arvo Code 扩展开发」Skill，按需添加，帮助 AI 制作符合规范的插件与 Skill；保留导入格式校验和失败原因。\n- 优化查看报告、查看日志的弹窗，支持刷新和导出。\n- 重试与继续处理直接在原会话恢复任务，无需重新发送消息；创建聊天分支时，新会话独立显示，继承分支点之前的上下文。\n- 完成 macOS 源码层面的平台适配准备，包括原生安装配置、钥匙串、快捷键、本地语音运行包及独立更新渠道。当前发布 Windows 安装包，macOS 安装包与实机验证后续进行。"
   }
 }
