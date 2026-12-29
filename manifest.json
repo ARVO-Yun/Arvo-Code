@@ -69,10 +69,10 @@
     }
   ],
   "release": {
-    "version": "0.1.68",
+    "version": "0.1.69",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.68-x64-setup.exe",
-    "sha256": "425fb736e0cfd796c8557d3d5bd25520f02205b367654bc66169b5308e4d91e9",
-    "notes": "新增子代理协作、免 Key 搜索自动切换，以及 Arvo Code 专属 Skill；停止主动扫描本机技能。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.69-x64-setup.exe",
+    "sha256": "15537da6c00527ae25492f07f66c44ef37d29a26fda2f573067aa2654f3df738",
+    "notes": "插件与 Skill 统一管理、导入校验、诊断日志和未知工具安全重试；改善更新网络兼容性。"
   }
 }
