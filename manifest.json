@@ -102,13 +102,19 @@
       "title": "Arvo Code 0.1.74 更新公告",
       "body": "- 输入框 @、/skill、/plugin 支持引用实际安装的 Skill 与当前可用插件；Skill 正文会传给 Agent，已启用的 MCP 插件实际工具定义会预载到本轮工具目录，免 Key 联网搜索也可引用。\n- 新增 /plan、/review、/summarize、/search、/test 任务快捷命令，保留模型、思考强度与附件选择。\n- 辅助对话支持文本 Skill 引用；工具插件仍由主 Agent 执行，停用或无法连接的插件不自动启用，原权限及审批保持不变。",
       "publishedAtMs": 1798555144734
+    },
+    {
+      "id": "arvo-code-0.1.75-identity-window-controls",
+      "title": "Arvo Code 0.1.75｜全新品牌图标与窗口控制",
+      "body": "- Windows 窗口控制采用 macOS 风格左上角红、黄、绿按钮，支持关闭、最小化以及最大化／还原，保留原有窗口拖动和菜单。\n- Arvo Code 启用独立品牌图标，采用深色几何 C、终端提示符和淡紫光标，与 Arvo Flow 区分。",
+      "publishedAtMs": 1798666679435
     }
   ],
   "release": {
-    "version": "0.1.74",
+    "version": "0.1.75",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.74-x64-setup.exe",
-    "sha256": "bd8871910aa458af5e66a1f32dec5a16d068b72d703b2b997dfdd5a379412ced",
-    "notes": "- 输入框 @、/skill、/plugin 支持引用实际安装的 Skill 与当前可用插件；Skill 正文会传给 Agent，已启用的 MCP 插件实际工具定义会预载到本轮工具目录，免 Key 联网搜索也可引用。\n- 新增 /plan、/review、/summarize、/search、/test 任务快捷命令，保留模型、思考强度与附件选择。\n- 辅助对话支持文本 Skill 引用；工具插件仍由主 Agent 执行，停用或无法连接的插件不自动启用，原权限及审批保持不变。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.75-x64-setup.exe",
+    "sha256": "8ab5739cd5eb3f763fa7438297e77cd68cae7a54443fb9be83e66e937740a3be",
+    "notes": "- Windows 窗口控制采用 macOS 风格左上角红、黄、绿按钮，支持关闭、最小化以及最大化／还原，保留原有窗口拖动和菜单。\n- Arvo Code 启用独立品牌图标，采用深色几何 C、终端提示符和淡紫光标，与 Arvo Flow 区分。"
   }
 }
