@@ -108,13 +108,19 @@
       "title": "Arvo Code 0.1.75｜全新品牌图标与窗口控制",
       "body": "- Windows 窗口控制采用 macOS 风格左上角红、黄、绿按钮，支持关闭、最小化以及最大化／还原，保留原有窗口拖动和菜单。\n- Arvo Code 启用独立品牌图标，采用深色几何 C、终端提示符和淡紫光标，与 Arvo Flow 区分。",
       "publishedAtMs": 1798666679435
+    },
+    {
+      "id": "arvo-code-0.1.76-arvi",
+      "title": "Arvo Code 0.1.76｜认识你的桌面伙伴 Arvi",
+      "body": "- 新增 Arvi 桌面吉祥物（设置中可选开启），支持待机、走动、跑动、悬停、点击欢跳和鼠标拖动；可显示真实 Agent 状态和任务计划进度。\n- 右侧主面板利用左侧窗口按钮腾出的顶部空间；窄屏或收起侧栏时保留菜单空间。\n- 修复 Windows 程序资源中的 Arvo Code 品牌图标，确保任务栏和 Dock 可读取新标志。\n- 公告支持配图，打开公告时按需加载，不影响正文。\n- 预置 Arvo Frame 本地 MCP 联动，默认关闭；连接需要支持该接口的新版本 Arvo Frame 正在运行，旧版不会启动重复服务。",
+      "publishedAtMs": 1798707672069
     }
   ],
   "release": {
-    "version": "0.1.75",
+    "version": "0.1.76",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.75-x64-setup.exe",
-    "sha256": "8ab5739cd5eb3f763fa7438297e77cd68cae7a54443fb9be83e66e937740a3be",
-    "notes": "- Windows 窗口控制采用 macOS 风格左上角红、黄、绿按钮，支持关闭、最小化以及最大化／还原，保留原有窗口拖动和菜单。\n- Arvo Code 启用独立品牌图标，采用深色几何 C、终端提示符和淡紫光标，与 Arvo Flow 区分。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.76-x64-setup.exe",
+    "sha256": "768fbf64b6c123474c6e63f8436194083dd50ac8e4d6efd7ba44e277b0ccf807",
+    "notes": "- 新增 Arvi 桌面吉祥物（设置中可选开启），支持待机、走动、跑动、悬停、点击欢跳和鼠标拖动；可显示真实 Agent 状态和任务计划进度。\n- 右侧主面板利用左侧窗口按钮腾出的顶部空间；窄屏或收起侧栏时保留菜单空间。\n- 修复 Windows 程序资源中的 Arvo Code 品牌图标，确保任务栏和 Dock 可读取新标志。\n- 公告支持配图，打开公告时按需加载，不影响正文。\n- 预置 Arvo Frame 本地 MCP 联动，默认关闭；连接需要支持该接口的新版本 Arvo Frame 正在运行，旧版不会启动重复服务。"
   }
 }
