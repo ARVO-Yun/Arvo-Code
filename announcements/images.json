@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "announcements": [
+    {
+      "id": "arvo-code-0.1.76-arvi",
+      "publishedAtMs": 1798707672069,
+      "images": [
+        {
+          "path": "announcements/arvi-076.png",
+          "sha256": "63759283feb8dd5ac237dc516d4460601e954a0322cd4ca42ad15227b02d9d05",
+          "alt": "Arvi 吉祥物：浅紫色像素代码精灵，深浅界面效果"
+        }
+      ]
+    }
+  ]
+}
