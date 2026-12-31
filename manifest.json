@@ -132,13 +132,19 @@
       "title": "Arvo Code × Arvo Frame｜让创意自由流动",
       "body": "创意不该被工具的边界困住。Arvo Code 与 Arvo Frame 相互联动，让编程、脚本构思与影像创作衔接到一起。从一句想法开始，把灵感变成可编辑、可持续打磨的作品。\n\n## 从想法到作品\n无论你擅长代码、设计，还是第一次尝试创作，都可以从自己熟悉的方式出发。让代码与画面彼此呼应，让每个人的想象力都有更多表达的可能。\n\n想写就写，想拍就拍。把复杂的执行交给 AI，把创作的决定权留给自己。\n\nArvo Code 已预置联动入口，完整体验将在支持联动的 Arvo Frame 版本中开放。",
       "publishedAtMs": 1798712294087
+    },
+    {
+      "id": "update-0.1.79-activity-layout",
+      "title": "Arvo Code 0.1.79｜动态排版优化",
+      "body": "- 优化动态与更新中心的图文排版：联动动态标题可显示 Arvo Code 与 Arvo Frame 各自的品牌小图标，并在正文介绍与详细描述之间展示配图。\n- 修复左侧长标题超出列表、出现横向滚动的问题；标题支持换行与截断提示，宽窗和窄窗均保持正常布局。",
+      "publishedAtMs": 1798712681720
     }
   ],
   "release": {
-    "version": "0.1.78",
+    "version": "0.1.79",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.78-x64-setup.exe",
-    "sha256": "730c0d352f24bc47ea4f0deabb56326556aebd4d9829efc21aa15a0ea952b485",
-    "notes": "- 动态与更新中心：原公告入口改为动态与更新，提供全部、动态、更新三个筛选，按已发布内容分类与时间排序。\n- 固定图标栏：首页、资料空间、站点、定时任务和更多，底部设置保留；其余功能和可用更新统一收进更多，不再自定义图标栏。\n- 新增显式会话引用：在输入框输入 @ 选择其他会话，或将会话拖入输入框，形成可预览、可移除的独立文本快照；发送时才将所选内容交给当前模型，分屏默认仍相互隔离。\n- 超驱模式并入思考滑档的最后一档，不再单独显示按钮；仍只向模型发送其支持的原生最高思考档。\n- Arvi 动作增强：新增自由斜向漫步、四边及角落探头、坐下与趴卧、兴奋与沮丧表情、欢跳和柔和次元穿梭；在安全位置可停靠输入区上缘，情绪与真实任务结果关联。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.79-x64-setup.exe",
+    "sha256": "9333e6e5ec95b48502af0be04cb7dae867c2cf499ee3d13080305bf638b19c70",
+    "notes": "- 优化动态与更新中心的图文排版：联动动态标题可显示 Arvo Code 与 Arvo Frame 各自的品牌小图标，并在正文介绍与详细描述之间展示配图。\n- 修复左侧长标题超出列表、出现横向滚动的问题；标题支持换行与截断提示，宽窗和窄窗均保持正常布局。"
   }
 }
