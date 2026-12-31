@@ -11,6 +11,17 @@
           "alt": "Arvi 吉祥物：浅紫色像素代码精灵，深浅界面效果"
         }
       ]
+    },
+    {
+      "id": "activity-code-frame-collab-20261231",
+      "publishedAtMs": 1798712294087,
+      "images": [
+        {
+          "path": "announcements/code-frame-collaboration.png",
+          "sha256": "0b2dc1f0f61cd606fd6b8cfe5f45f7c4e25efa9887c63c2aab6f1d7a82cc4001",
+          "alt": "Arvo Code 与 Arvo Frame 的实际工作台界面"
+        }
+      ]
     }
   ]
 }
