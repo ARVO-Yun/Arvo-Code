@@ -114,13 +114,19 @@
       "title": "Arvo Code 0.1.76｜认识你的桌面伙伴 Arvi",
       "body": "- 新增 Arvi 桌面吉祥物（设置中可选开启），支持待机、走动、跑动、悬停、点击欢跳和鼠标拖动；可显示真实 Agent 状态和任务计划进度。\n- 右侧主面板利用左侧窗口按钮腾出的顶部空间；窄屏或收起侧栏时保留菜单空间。\n- 修复 Windows 程序资源中的 Arvo Code 品牌图标，确保任务栏和 Dock 可读取新标志。\n- 公告支持配图，打开公告时按需加载，不影响正文。\n- 预置 Arvo Frame 本地 MCP 联动，默认关闭；连接需要支持该接口的新版本 Arvo Frame 正在运行，旧版不会启动重复服务。",
       "publishedAtMs": 1798707672069
+    },
+    {
+      "id": "arvo-code-0.1.77-overdrive-dock",
+      "title": "Arvo Code 0.1.77｜自由分屏与超驱模式",
+      "body": "- 新增自由拖拽多会话分屏：将侧栏会话拖入工作台，上下左右分屏、重新排列、调整大小，支持同时聊天及执行任务；每个分屏独立保留会话记录、输入与运行状态。\n- 新增 Overdrive（超驱模式）：自动选用当前模型支持的最高思考档，并为复杂任务启用增强执行与结果复核；无思考档的模型同样可用，不改变原有权限，可能增加 Token 消耗。\n- 修复 Arvi 桌面吉祥物在任务栏和窗口切换列表出现重复应用入口的问题。",
+      "publishedAtMs": 1798710493544
     }
   ],
   "release": {
-    "version": "0.1.76",
+    "version": "0.1.77",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.76-x64-setup.exe",
-    "sha256": "768fbf64b6c123474c6e63f8436194083dd50ac8e4d6efd7ba44e277b0ccf807",
-    "notes": "- 新增 Arvi 桌面吉祥物（设置中可选开启），支持待机、走动、跑动、悬停、点击欢跳和鼠标拖动；可显示真实 Agent 状态和任务计划进度。\n- 右侧主面板利用左侧窗口按钮腾出的顶部空间；窄屏或收起侧栏时保留菜单空间。\n- 修复 Windows 程序资源中的 Arvo Code 品牌图标，确保任务栏和 Dock 可读取新标志。\n- 公告支持配图，打开公告时按需加载，不影响正文。\n- 预置 Arvo Frame 本地 MCP 联动，默认关闭；连接需要支持该接口的新版本 Arvo Frame 正在运行，旧版不会启动重复服务。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.77-x64-setup.exe",
+    "sha256": "895246edba5e9fe0c57e4b3b341f8881084b83d2d298e984870498991ad3cafd",
+    "notes": "- 新增自由拖拽多会话分屏：将侧栏会话拖入工作台，上下左右分屏、重新排列、调整大小，支持同时聊天及执行任务；每个分屏独立保留会话记录、输入与运行状态。\n- 新增 Overdrive（超驱模式）：自动选用当前模型支持的最高思考档，并为复杂任务启用增强执行与结果复核；无思考档的模型同样可用，不改变原有权限，可能增加 Token 消耗。\n- 修复 Arvi 桌面吉祥物在任务栏和窗口切换列表出现重复应用入口的问题。"
   }
 }
