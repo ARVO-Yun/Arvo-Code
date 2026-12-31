@@ -138,13 +138,19 @@
       "title": "Arvo Code 0.1.79｜动态排版优化",
       "body": "- 优化动态与更新中心的图文排版：联动动态标题可显示 Arvo Code 与 Arvo Frame 各自的品牌小图标，并在正文介绍与详细描述之间展示配图。\n- 修复左侧长标题超出列表、出现横向滚动的问题；标题支持换行与截断提示，宽窗和窄窗均保持正常布局。",
       "publishedAtMs": 1798712681720
+    },
+    {
+      "id": "update-0.1.80-agent-startup-frame",
+      "title": "Arvo Code 0.1.80：全新启动体验与 Agent 联动",
+      "body": "- 新增启动动画：品牌图标与名称从中央过渡到侧栏与标题位置，遵循减少动态效果设置。\n- 新增正式 Arvo Code Agent 命令行身份和安装注册，支持 ACP v1 会话、流式回复、取消及只读工作区工具；外部客户端需支持 ACP 或完成相应适配。\n- 提供 Magpie 专用 Agent 适配包及独立的本地授权配置；凭据由用户主动授权，保留原模型设置。\n- 优化 Arvo Code 与 Arvo Frame 联动：会话工程定位、工具发现、连续操作及时间线编辑与冲突恢复。完整联动需搭配支持该能力的 Arvo Frame 版本。",
+      "publishedAtMs": 1798714686462
     }
   ],
   "release": {
-    "version": "0.1.79",
+    "version": "0.1.80",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.79-x64-setup.exe",
-    "sha256": "9333e6e5ec95b48502af0be04cb7dae867c2cf499ee3d13080305bf638b19c70",
-    "notes": "- 优化动态与更新中心的图文排版：联动动态标题可显示 Arvo Code 与 Arvo Frame 各自的品牌小图标，并在正文介绍与详细描述之间展示配图。\n- 修复左侧长标题超出列表、出现横向滚动的问题；标题支持换行与截断提示，宽窗和窄窗均保持正常布局。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.80-x64-setup.exe",
+    "sha256": "c6456beb4b4d94d4778b26cab1945f10c87a6800cfd5564f924592a3286b9b5b",
+    "notes": "- 新增启动动画：品牌图标与名称从中央过渡到侧栏与标题位置，遵循减少动态效果设置。\n- 新增正式 Arvo Code Agent 命令行身份和安装注册，支持 ACP v1 会话、流式回复、取消及只读工作区工具；外部客户端需支持 ACP 或完成相应适配。\n- 提供 Magpie 专用 Agent 适配包及独立的本地授权配置；凭据由用户主动授权，保留原模型设置。\n- 优化 Arvo Code 与 Arvo Frame 联动：会话工程定位、工具发现、连续操作及时间线编辑与冲突恢复。完整联动需搭配支持该能力的 Arvo Frame 版本。"
   }
 }
