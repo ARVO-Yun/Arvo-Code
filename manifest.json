@@ -144,13 +144,19 @@
       "title": "Arvo Code 0.1.80：全新启动体验与 Agent 联动",
       "body": "- 新增启动动画：品牌图标与名称从中央过渡到侧栏与标题位置，遵循减少动态效果设置。\n- 新增正式 Arvo Code Agent 命令行身份和安装注册，支持 ACP v1 会话、流式回复、取消及只读工作区工具；外部客户端需支持 ACP 或完成相应适配。\n- 提供 Magpie 专用 Agent 适配包及独立的本地授权配置；凭据由用户主动授权，保留原模型设置。\n- 优化 Arvo Code 与 Arvo Frame 联动：会话工程定位、工具发现、连续操作及时间线编辑与冲突恢复。完整联动需搭配支持该能力的 Arvo Frame 版本。",
       "publishedAtMs": 1798714686462
+    },
+    {
+      "id": "update-0.1.81-cli",
+      "title": "Arvo Code 0.1.81｜全新配套 Agent CLI",
+      "body": "- 新增 Arvo Code Agent CLI：在 Windows 终端运行 arvo-code 即可进入原生交互式开发工作台，保留彩色动态 Arvi、单输入框和连续流式输出。\n- CLI 与桌面版配套：启动新版桌面后同步已启用的模型服务，在 CLI 中切换模型、思考强度、工作区和权限；沿用本机安全凭据，会话相互独立。\n- 支持斜杠指令、临时选择菜单、键盘快捷键、创建独立会话、模型实际报告的用量显示及上下文压缩；默认只读，文件修改和命令执行须逐项确认。\n- 保留 ACP Agent 发现和 Magpie 适配入口；支持单次只读 exec（使用显式环境变量配置）。本次发布 Windows x64 配套安装包。",
+      "publishedAtMs": 1798796668121
     }
   ],
   "release": {
-    "version": "0.1.80",
+    "version": "0.1.81",
     "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/tag/latest",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.80-x64-setup.exe",
-    "sha256": "c6456beb4b4d94d4778b26cab1945f10c87a6800cfd5564f924592a3286b9b5b",
-    "notes": "- 新增启动动画：品牌图标与名称从中央过渡到侧栏与标题位置，遵循减少动态效果设置。\n- 新增正式 Arvo Code Agent 命令行身份和安装注册，支持 ACP v1 会话、流式回复、取消及只读工作区工具；外部客户端需支持 ACP 或完成相应适配。\n- 提供 Magpie 专用 Agent 适配包及独立的本地授权配置；凭据由用户主动授权，保留原模型设置。\n- 优化 Arvo Code 与 Arvo Frame 联动：会话工程定位、工具发现、连续操作及时间线编辑与冲突恢复。完整联动需搭配支持该能力的 Arvo Frame 版本。"
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Code/releases/download/latest/Arvo-Code-0.1.81-x64-setup.exe",
+    "sha256": "c3d7bf21081179ecb14e07b9349b760de3391541de3e08049519d17b382e1a9b",
+    "notes": "- 新增 Arvo Code Agent CLI：在 Windows 终端运行 arvo-code 即可进入原生交互式开发工作台，保留彩色动态 Arvi、单输入框和连续流式输出。\n- CLI 与桌面版配套：启动新版桌面后同步已启用的模型服务，在 CLI 中切换模型、思考强度、工作区和权限；沿用本机安全凭据，会话相互独立。\n- 支持斜杠指令、临时选择菜单、键盘快捷键、创建独立会话、模型实际报告的用量显示及上下文压缩；默认只读，文件修改和命令执行须逐项确认。\n- 保留 ACP Agent 发现和 Magpie 适配入口；支持单次只读 exec（使用显式环境变量配置）。本次发布 Windows x64 配套安装包。"
   }
 }
